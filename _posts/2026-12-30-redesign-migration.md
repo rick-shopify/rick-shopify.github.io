@@ -1,6 +1,6 @@
 ---
 title: "Traffic or sales dropped after a redesign? Look here first"
-date: 2026-12-30 14:20:00 +0800
+date: 2026-12-30 06:20:00 +0000
 categories: [Growth]
 description: "Search indexing, ad tracking, and legacy features are easy to lose in a theme switch. Includes a pre-launch checklist."
 minutes: 5
@@ -18,7 +18,7 @@ A theme that has been live for a few years collects a lot of history:
 - Search engine verification tags
 - Special logic for individual products
 - Code snippets inserted by apps
-- Entry points for support, loyalty, and referrals
+- Entry points for customer support and marketing tools
 
 I turn these into a checklist and mark each one to keep, replace, or retire. That time up front is almost always less than firefighting after launch.
 
@@ -36,7 +36,7 @@ I turn these into a checklist and mark each one to keep, replace, or retire. Tha
 
 ## Protect your ad data
 
-If ad performance drops across every channel right after a redesign, inspect tracking before changing your campaigns.
+If ad performance drops right after a redesign, inspect tracking before changing your campaigns.
 
 - Were manually added tags carried over from the old theme?
 - Do product views, add to cart, checkout, and purchase events all fire?
@@ -47,7 +47,7 @@ Reporting purchases through Shopify's official channel apps or Customer Events p
 
 ## Migrate in stages and test first
 
-For large volumes of pages or product data, I export and import with scripts and do a trial run in a development store. Before any bulk write, I preview exactly what will change.
+For large volumes of pages or product data, use scripts to export and import, and do a trial run in a development store. Before any bulk write, preview exactly what will change.
 
 ## Launch checklist
 

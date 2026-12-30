@@ -1,14 +1,14 @@
 ---
 title: "How to build a sale page that converts and can be reused"
-date: 2026-12-30 14:40:00 +0800
+date: 2026-12-30 06:40:00 +0000
 categories: [Conversion]
-description: "Lessons from building Shopify campaign pages, covering layout, price display, and pre-launch checks."
+description: "A practical guide to Shopify campaign pages, covering layout, price display, and pre-launch checks."
 minutes: 5
 cover: c
 cover_text: Sale
 ---
 
-Black Friday, the holidays, an anniversary sale. Building every campaign page from scratch is expensive and always rushed. After working on many of them, I prefer to treat a sale page as a reusable toolkit.
+Black Friday, the holidays, an anniversary sale. Building every campaign page from scratch is expensive and always rushed. A better approach is to treat a sale page as a reusable toolkit.
 
 ## Make the offer clear in three seconds
 

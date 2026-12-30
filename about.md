@@ -6,16 +6,17 @@ lead: "I'm Rick, a developer focused on Shopify storefronts."
 description: "Learn about Rick's Shopify experience, skills, and way of working."
 ---
 
-I've spent years building Shopify storefronts on an in-house e-commerce team, working closely with marketers, designers, product managers, and SEO specialists. That taught me something simple: looking good on launch day is the minimum. A store is only truly useful when product launches, campaigns, and updates stay easy month after month.
+I build and improve Shopify stores. Looking good on launch day is the minimum. A store is only truly useful when product launches, campaigns, and updates stay easy month after month.
 
-## What I've worked on
+## What I work on
 
-- **Full store redesigns.** I contributed to a complete rebuild of a brand's flagship store, developing core shopping pages such as product, collection, and cart pages and migrating a large number of content pages.
-- **Multi-market stores.** I've maintained stores across several countries and regions, handling code syncs, localization, and content migration between stores.
-- **Marketing campaigns.** I've built sale landing pages, bundles, free gifts, subscription purchasing, interactive giveaways, and loyalty pages.
-- **Speed and usability.** I track site performance over time and have improved above-the-fold loading, mobile layouts, and accessibility.
-- **Search and tracking.** I handle technical SEO, broken links, and redirects, and I've implemented and debugged ad pixels and on-site analytics.
-- **Custom development.** I've contributed to custom Shopify apps for internal teams and written tools that update and migrate store data in bulk.
+- **Storefronts.** Homepages, product pages, collection pages, and carts that work well on every screen.
+- **Redesigns.** Updating an existing store while keeping its content and key features intact.
+- **Campaigns.** Landing pages and promotional sections your team can reuse.
+- **International selling.** Storefronts that support more than one language or market.
+- **Speed and usability.** Faster loading, cleaner mobile layouts, and better accessibility.
+- **Search and tracking.** Technical SEO and reliable analytics and ad tracking.
+- **Custom features.** Tailored functionality and automation for work that takes too long by hand.
 
 ## Skills
 
@@ -35,4 +36,4 @@ I've spent years building Shopify storefronts on an in-house e-commerce team, wo
 
 **Changes are previewed first.** Work on a live store happens in a duplicate theme or test environment and goes live only after you approve it.
 
-**Client privacy comes first.** I don't share the brands, data, or business details of past projects, and yours will get the same treatment.
+**Client privacy comes first.** I keep project details confidential.

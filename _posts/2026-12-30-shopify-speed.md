@@ -1,6 +1,6 @@
 ---
 title: "Slow Shopify store? The 5 places I check first"
-date: 2026-12-30 14:50:00 +0800
+date: 2026-12-30 06:50:00 +0000
 categories: [Growth]
 description: "You paid for the click, but the shopper left before the page loaded. Here's how I investigate slow loading on Shopify."
 minutes: 5

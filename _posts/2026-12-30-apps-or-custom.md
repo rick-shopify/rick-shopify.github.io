@@ -1,6 +1,6 @@
 ---
 title: "Too many Shopify apps? When custom development makes sense"
-date: 2026-12-30 14:30:00 +0800
+date: 2026-12-30 06:30:00 +0000
 categories: [Store Setup]
 description: "Built-in features, apps, and custom code each have their place. Here's how to decide where your money should go."
 minutes: 5
@@ -32,13 +32,13 @@ Beyond price, check theme compatibility, styling options, and whether you can ex
 | --- | --- |
 | You use a fraction of an app | Paying monthly for an announcement bar or size chart |
 | The app clashes with your brand | A widget that won't fit your product page design |
-| Your business rules are unusual | Special bundles, gift limits, or checkout validation |
+| Your business rules are unusual | Special bundles or checkout rules |
 | Repetitive manual work piles up | Bulk product edits or syncing content across stores |
-| Several apps can't deliver one experience | Navigation, comparison, and recommendations managed together |
+| Several apps can't deliver one experience | Content that needs to stay consistent across many pages |
 
 ## Levels of custom development
 
-**Theme development** handles display and interaction inside your theme, such as product comparisons, quizzes, and custom navigation. It needs no extra server and costs stay manageable.
+**Theme development** handles display and interaction inside your theme, such as custom product layouts and interactive content. It needs no extra server and costs stay manageable.
 
 **Shopify Functions** customize discounts, cart bundles, delivery options, and checkout validation. They run on Shopify's own infrastructure. Using them through a custom app depends on your Shopify plan, so confirm eligibility first.
 

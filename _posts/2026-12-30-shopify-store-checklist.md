@@ -1,6 +1,6 @@
 ---
 title: "6 things to decide before hiring a Shopify developer"
-date: 2026-12-30 15:00:00 +0800
+date: 2026-12-30 07:00:00 +0000
 categories: [Store Setup]
 description: "Sorting out budget, theme, pages, and maintenance before you start saves time and costly rework."
 minutes: 5

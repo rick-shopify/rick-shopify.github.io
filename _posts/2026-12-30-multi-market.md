@@ -1,6 +1,6 @@
 ---
 title: "Taking your Shopify store global? Translation is only step one"
-date: 2026-12-30 14:10:00 +0800
+date: 2026-12-30 06:10:00 +0000
 categories: [Conversion]
 description: "Common pitfalls with languages, currencies, and multiple storefronts, and how to keep every market in sync."
 minutes: 5
@@ -29,11 +29,11 @@ Product titles and descriptions get translated. These corners often don't:
 - SEO titles and descriptions
 - Order notification emails
 
-That's why customer-facing text belongs in locale files or theme settings from day one. Before launch, I scan the code and pages with a script to flag likely untranslated text, then review it by hand.
+That's why customer-facing text belongs in locale files or theme settings from day one. Before launch, review every template and interaction for leftover text.
 
 ## Leave room for longer words
 
-The same sentence in German or French often runs longer than in English. Buttons, menus, and spec tables that fit perfectly can wrap or overflow. Build components that tolerate wrapping and test them in your longest language.
+Translated sentences often run longer than the English original. Buttons, menus, and spec tables that fit perfectly can wrap or overflow. Build components that tolerate wrapping and test them in your longest language.
 
 ## Localize prices and conventions
 

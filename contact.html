@@ -14,22 +14,24 @@ description: 联系 Rick，咨询 Shopify 建站、主题定制和网站优化�
 <section class="wrap section-tight contact">
   <div class="contact-box">
     <h2>联系方式</h2>
-    {% if site.contact_email != blank %}
+    {% assign email = site.contact_email | default: '' | strip %}
+    {% assign wechat = site.contact_wechat | default: '' | strip %}
+    {% if email.size > 0 %}
     <div class="contact-row">
       <div><small>邮箱</small><strong>{{ site.contact_email }}</strong></div>
       <button type="button" class="copy" data-copy="{{ site.contact_email }}">复制</button>
     </div>
     {% endif %}
-    {% if site.contact_wechat != blank %}
+    {% if wechat.size > 0 %}
     <div class="contact-row">
       <div><small>微信</small><strong>{{ site.contact_wechat }}</strong></div>
       <button type="button" class="copy" data-copy="{{ site.contact_wechat }}">复制</button>
     </div>
     {% endif %}
-    {% if site.contact_email != blank %}
+    {% if email.size > 0 %}
     <a class="btn btn-accent" href="mailto:{{ site.contact_email }}?subject=Shopify 建站咨询">发送邮件</a>
     {% endif %}
-    {% if site.contact_email == blank and site.contact_wechat == blank %}
+    {% if email.size == 0 and wechat.size == 0 %}
     <p>联系方式即将公布，请稍后再来。</p>
     {% endif %}
   </div>

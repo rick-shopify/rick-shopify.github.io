@@ -1,0 +1,33 @@
+title: Rick 的 Shopify 笔记
+description: 记录 Shopify 开发、运营和独立站相关的实践与思考
+url: https://rick-zjw.github.io
+github_username: Rick-zjw
+lang: zh-CN
+timezone: Asia/Shanghai
+future: true
+
+permalink: /blog/:year/:month/:title.html
+excerpt_separator: "<!-- more -->"
+
+paginate: 10
+paginate_path: /page/:num/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-paginate
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% for post in paginator.posts %}
+<article class="post-item">
+  <h1><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h1>
+  <div class="content">
+    {% if post.content contains '<!-- more -->' %}
+      {{ post.excerpt }}
+    {% else %}
+      <p>{{ post.content | strip_html | strip | truncate: 160 }}</p>
+    {% endif %}
+  </div>
+  <p><a href="{{ post.url | relative_url }}">继续阅读全文 »</a></p>
+  <p class="meta">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
+    {% if post.categories.size > 0 %} · {{ post.categories | join: "、" }}{% endif %}
+  </p>
+</article>
+{% endfor %}
+
+{% if paginator.total_pages > 1 %}
+<nav class="pager">
+  <span>{% if paginator.previous_page %}<a href="{{ paginator.previous_page_path | relative_url }}">« 较新的文章</a>{% endif %}</span>
+  <span>{% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">较早的文章 »</a>{% endif %}</span>
+</nav>
+{% endif %}

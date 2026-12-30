@@ -1,62 +1,62 @@
 ---
-title: 网站改版后流量和订单下滑？问题常出在这里
+title: "Traffic or sales dropped after a redesign? Look here first"
 date: 2026-12-30 14:20:00 +0800
-categories: [性能与增长]
-description: 换主题或整站改版时，搜索收录、广告追踪和历史功能最容易被遗漏。附一份上线前检查清单。
-minutes: 7
+categories: [Growth]
+description: "Search indexing, ad tracking, and legacy features are easy to lose in a theme switch. Includes a pre-launch checklist."
+minutes: 5
 cover: e
 cover_text: Revamp
 ---
 
-新网站漂漂亮亮地上线，过几天却发现自然流量下降，或者广告后台的转化数对不上。这类问题大多不是设计造成的，而是旧网站里那些“看不见的东西”没有搬过来。
+The new site launches and looks great. A few days later, organic traffic dips or ad conversions stop adding up. Usually the design isn't to blame. The invisible pieces of the old site just didn't make the move.
 
-## 改版前先盘点旧网站
+## Audit the old store first
 
-一个运营了几年的店铺，主题里往往藏着很多历史积累：
+A theme that has been live for a few years collects a lot of history:
 
-- 广告和统计代码
-- 搜索引擎的站点验证标记
-- 针对个别商品写的特殊逻辑
-- 插件插入的代码片段
-- 客服、会员、推荐返利等入口
+- Ad and analytics tags
+- Search engine verification tags
+- Special logic for individual products
+- Code snippets inserted by apps
+- Entry points for support, loyalty, and referrals
 
-我会先把这些整理成清单，逐项确认是保留、替换还是废弃。这一步花的时间，通常比上线后救火少得多。
+I turn these into a checklist and mark each one to keep, replace, or retire. That time up front is almost always less than firefighting after launch.
 
-## 保住搜索流量
+## Protect your search traffic
 
-**网址尽量不变。** 确实要改的，设置 301 重定向，把旧地址指向内容最接近的新地址。
+**Keep URLs stable.** When one must change, add a 301 redirect to the closest matching page.
 
-**避免连环跳转。** A 跳到 B，B 后来又跳到 C，时间一长链路越来越乱。新增重定向时，顺手把旧的直接指向最终地址。
+**Avoid redirect chains.** If A points to B and B later points to C, things get messy. Update older redirects to point straight to the final page.
 
-**检查页面结构。** 每页保留一个清晰的主标题，商品结构化数据完整，图片有替代文字。
+**Check page structure.** Keep one clear main heading per page, complete product structured data, and alt text on images.
 
-**留意 robots 设置。** 测试阶段屏蔽搜索引擎的设置如果被带到线上，后果很严重。现在一些 AI 搜索和广告渠道也有自己的爬虫，同样要确认没有误拦。
+**Review robots rules.** A setting that blocked crawlers during testing can do serious damage if it goes live. AI search and ad platforms have their own crawlers too, so make sure those aren't blocked by accident.
 
-**清理站内失效链接。** 导航和页脚里一个过期链接，会出现在全站每个页面上。
+**Fix broken internal links.** One dead link in the header or footer appears on every page of the site.
 
-## 保住广告数据
+## Protect your ad data
 
-改版后如果各渠道的广告回报同时异常，先别急着调投放，检查一下追踪代码。
+If ad performance drops across every channel right after a redesign, inspect tracking before changing your campaigns.
 
-- 旧主题里手动添加的代码是否都迁移了
-- 浏览商品、加购、结账、购买这几个关键事件是否都能触发
-- 同一事件有没有被重复上报
-- 购买金额和币种是否正确
+- Were manually added tags carried over from the old theme?
+- Do product views, add to cart, checkout, and purchase events all fire?
+- Is any event counted twice?
+- Are order value and currency correct?
 
-购买事件建议通过 Shopify 官方渠道应用或“客户事件”里的像素来上报，比把代码散落在主题各处更可靠。
+Reporting purchases through Shopify's official channel apps or Customer Events pixels is more reliable than scattering code through theme files.
 
-## 分批迁移，先在测试环境验证
+## Migrate in stages and test first
 
-页面和商品数据较多时，我会用工具批量导出再导入，先在测试店铺跑通。涉及写入的操作，先只读预览一遍将要修改的内容，确认后再执行。
+For large volumes of pages or product data, I export and import with scripts and do a trial run in a development store. Before any bulk write, I preview exactly what will change.
 
-## 上线检查清单
+## Launch checklist
 
-- 主要商品从浏览到下单全流程走通
-- 折扣、赠品、订阅价格正确
-- 旧网址跳转正常
-- 站点地图和 robots 设置正确
-- 广告转化事件验证通过
-- 联系表单能收到邮件
-- 旧主题保留备份，必要时可以切回
+- Key products work from browsing through purchase
+- Discounts, gifts, and subscription prices are correct
+- Old URLs redirect properly
+- Sitemap and robots settings are right
+- Ad conversion events are verified
+- Contact form submissions arrive
+- The old theme is kept as a fallback
 
-> 尽量避开大促前夕切换新主题，给观察和修复留出时间。
+> Avoid switching themes right before a major sale. Leave yourself time to monitor and fix.

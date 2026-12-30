@@ -1,18 +1,18 @@
 ---
 layout: default
-title: 全部文章
-description: 写给商家的 Shopify 建站、运营和优化经验。
+title: All articles
+description: Practical advice for merchants on building, running, and improving a Shopify store.
 ---
 <section class="page-head">
   <div class="wrap">
-    <p class="kicker">建站笔记</p>
-    <h1>全部文章</h1>
+    <p class="kicker">Articles</p>
+    <h1>All articles</h1>
     <p class="lead">{{ page.description }}</p>
   </div>
 </section>
 <section class="wrap section-tight">
-  <div class="filters" role="group" aria-label="按分类筛选">
-    <button type="button" class="filter" data-filter="" aria-pressed="true">全部</button>
+  <div class="filters" role="group" aria-label="Filter by category">
+    <button type="button" class="filter" data-filter="" aria-pressed="true">All</button>
     {% for category in site.categories %}
     <button type="button" class="filter" data-filter="{{ category[0] }}" aria-pressed="false">{{ category[0] }}</button>
     {% endfor %}

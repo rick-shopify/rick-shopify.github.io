@@ -1,60 +1,60 @@
 ---
-title: 大促活动页怎么做，才能既好卖又能反复用
+title: "How to build a sale page that converts and can be reused"
 date: 2026-12-30 14:40:00 +0800
-categories: [运营转化]
-description: 从页面结构、价格展示到上线检查，聊聊做 Shopify 促销活动页时积累的经验。
-minutes: 6
+categories: [Conversion]
+description: "Lessons from building Shopify campaign pages, covering layout, price display, and pre-launch checks."
+minutes: 5
 cover: c
 cover_text: Sale
 ---
 
-黑五、圣诞、周年庆，每次大促都从零做一张活动页，既费钱又赶时间。做过不少活动页之后，我越来越倾向于把它当成一套可以反复使用的工具来设计。
+Black Friday, the holidays, an anniversary sale. Building every campaign page from scratch is expensive and always rushed. After working on many of them, I prefer to treat a sale page as a reusable toolkit.
 
-## 页面结构：让顾客三秒内看懂
+## Make the offer clear in three seconds
 
-顾客从广告点进来，耐心很有限。首屏至少要回答三个问题：什么活动、优惠多少、什么时候结束。
+Visitors from ads have little patience. The first screen should answer three questions: what's the event, how much do I save, and when does it end?
 
-一个常用的结构是：
+A structure that works well:
 
-1. 首屏：活动主题、核心优惠、跳转按钮
-2. 主推商品：放最有吸引力的两三款
-3. 分类选购：商品多时加锚点导航
-4. 组合套装：用来提高客单价
-5. 信任信息：评价、配送、退换政策
-6. 活动规则和常见问题
+1. Hero with the campaign theme, main offer, and a call to action
+2. Two or three featured deals
+3. Products by category, with jump links for larger ranges
+4. Bundles to raise order value
+5. Trust signals such as reviews, shipping, and returns
+6. Terms and FAQs
 
-## 价格展示：前后必须一致
+## Keep prices consistent through checkout
 
-活动页上最伤信任的问题，是页面写着一个价，结账时变成另一个价。
+Few things hurt trust faster than one price on the page and another at checkout.
 
-Shopify 的自动折扣通常要到购物车或结账环节才生效。如果想在商品卡片上提前展示折后价，就需要额外处理。这时有几条原则：
+Shopify's automatic discounts usually apply in the cart or at checkout, so showing the discounted price on a product card takes extra work. A few rules help:
 
-- 折扣信息尽量只维护一处，避免多处手填。
-- 没有折扣的商品不显示折扣角标。
-- 切换规格后，价格、角标和订阅选项要同步更新。
-- 上线前把主要商品逐个走到结账页核对。
+- Maintain discount data in one place wherever possible.
+- Hide sale badges on products that aren't discounted.
+- Update price, badge, and subscription options when the variant changes.
+- Take your key products through to checkout before launch.
 
-## 做成模块，下次换内容就行
+## Build sections once and reuse them
 
-我会把活动页拆成横幅、商品列表、套装、倒计时、规则说明等模块。标题、配色、商品、按钮文字都放进后台设置。
+I split campaign pages into sections such as banners, product grids, bundles, countdowns, and terms. Headings, colors, products, and button labels all live in theme settings.
 
-下一次活动，运营复制一份模板，替换内容就能用。开发只需要处理真正新的玩法。
+For the next sale, your team duplicates the template and swaps the content. Developers only step in for genuinely new ideas.
 
-配置项也不是越多越好。只开放经常会改的部分，其余保持统一，页面不容易被改乱。
+More settings aren't always better. Expose what changes often and keep the rest fixed, so the layout stays intact.
 
-## 别漏掉这些小状态
+## Plan for edge cases
 
-- 某个分类只剩一个商品时，排版是否正常
-- 商品售罄后按钮怎么显示
-- 轮播内容不满一屏时，箭头是否隐藏
-- 外语标题变长后会不会撑破布局
+- Does the layout hold up when a category has one product left?
+- What does the button show when an item sells out?
+- Are carousel arrows hidden when everything fits on screen?
+- Do longer translated headings break the layout?
 
-这些情况在设计稿里很少出现，上线后却很常见。
+These rarely appear in design mockups but show up often after launch.
 
-## 提前想好怎么下线
+## Decide early how the sale ends
 
-活动结束后，广告、邮件和社交媒体里的链接还会有人点。直接删页面会让这些访客看到 404。
+Links in ads, emails, and social posts keep getting clicks after a campaign ends. Deleting the page sends those visitors to a 404.
 
-比较好的做法是提前定好去向：跳到相关的商品集合，或者保留一个常驻的优惠页面。同时记得撤掉首页入口和导航里的链接。
+Choose a destination in advance, such as a related collection or an evergreen offers page, and remember to remove homepage and menu links.
 
-> 每个活动模块交付时，我都会写清楚两件事：怎么开启，怎么下线。
+> For every campaign section I deliver, I document two things: how to turn it on and how to take it down.

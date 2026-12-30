@@ -1,53 +1,53 @@
 ---
-title: 把 Shopify 店铺开到更多国家，翻译只是第一步
+title: "Taking your Shopify store global? Translation is only step one"
 date: 2026-12-30 14:10:00 +0800
-categories: [运营转化]
-description: 多语言、多币种和多站点维护中常见的坑，以及怎样让几个市场的店铺保持同步。
-minutes: 6
+categories: [Conversion]
+description: "Common pitfalls with languages, currencies, and multiple storefronts, and how to keep every market in sync."
+minutes: 5
 cover: f
 cover_text: Global
 ---
 
-一个市场跑通之后，很多商家会考虑拓展到其他国家。最直接的想法是把网站复制一份、翻译一下。实际做起来，翻译往往只占工作量的一部分。
+Once one market is working, expanding abroad is a natural next step. The obvious plan is to copy the site and translate it. In practice, translation is only part of the job.
 
-## 一个店铺多市场，还是多个店铺
+## One store or several
 
-| 方式 | 优点 | 需要考虑 |
+| Approach | Advantages | Considerations |
 | --- | --- | --- |
-| 单店 + Shopify Markets | 统一管理，成本低 | 各市场差异化空间有限 |
-| 每个市场单独开店 | 商品、价格、运营完全独立 | 维护多套后台和主题 |
+| One store with Shopify Markets | Central management, lower cost | Less room to differ by market |
+| A separate store per market | Full control of catalog, pricing, and operations | Multiple admins and themes to maintain |
 
-刚开始试水新市场，单店多市场通常就够了。当各市场的商品线、团队和活动节奏差别很大时，再考虑拆分。
+For testing a new market, a single store is usually enough. Separate stores make more sense when product lines, teams, and campaign calendars diverge.
 
-## 最容易漏翻的地方
+## The text most often left untranslated
 
-商品标题和描述一般都会翻，漏掉的常常是这些角落：
+Product titles and descriptions get translated. These corners often don't:
 
-- 写死在主题代码里的按钮和提示语
-- 加入购物车、表单报错等交互后才出现的文字
-- 图片里的文字
-- 页面的 SEO 标题和描述
-- 订单通知邮件
+- Button labels and messages hard-coded in the theme
+- Text that appears after an action, like cart updates or form errors
+- Words embedded in images
+- SEO titles and descriptions
+- Order notification emails
 
-所以开发时就要把面向顾客的文字放进语言文件或后台设置里。上线前，我会用脚本把代码和页面扫一遍，列出疑似没翻译的内容，再人工核对。
+That's why customer-facing text belongs in locale files or theme settings from day one. Before launch, I scan the code and pages with a script to flag likely untranslated text, then review it by hand.
 
-## 给更长的文字留空间
+## Leave room for longer words
 
-同一句话，德语、法语往往比英语长不少。原本刚好放下的按钮、导航和参数表，换种语言就可能换行甚至溢出。设计组件时要允许文字换行，并用最长的那种语言检查一遍。
+The same sentence in German or French often runs longer than in English. Buttons, menus, and spec tables that fit perfectly can wrap or overflow. Build components that tolerate wrapping and test them in your longest language.
 
-## 价格和习惯要本地化
+## Localize prices and conventions
 
-- 货币符号的位置、小数点和千分位的写法各地不同。
-- 有的市场习惯展示含税价，有的习惯展示不含税价。
-- 尺码、计量单位、日期格式需要转换。
-- 配送说明、退换政策和支付方式要符合当地情况。
+- Currency symbol placement and decimal separators vary.
+- Some markets expect tax-inclusive prices and others don't.
+- Sizing, units, and date formats may need converting.
+- Shipping, returns, and payment methods should match local expectations.
 
-## 代码保持同源，后续才好维护
+## Share one codebase
 
-如果有多个店铺，最怕的是各改各的，一年后变成几套完全不同的代码，每个新功能都要重做几遍。
+With several stores, the biggest risk is drift. After a year of separate edits you have several different codebases, and every feature must be built again for each.
 
-比较好的方式是共用一套基础主题，把市场差异尽量放在配置和语言文件里。新功能在主站验证后，再按固定流程同步到其他站点，每个站点单独测试。
+A better approach is one shared base theme, with market differences kept in settings and locale files. Prove a feature in the main store, roll it out through a consistent process, and test each store individually.
 
-跨店复制页面时还要注意，图片、视频和商品引用在新店铺里并不存在，需要一并迁移或替换。
+When copying pages between stores, remember that images, videos, and product references don't exist in the new store until you migrate or replace them.
 
-> 拓展新市场前，先把主站的内容结构整理规范，后面每多开一个市场都会轻松一些。
+> Tidy up your main store's content structure before expanding. Every market after that gets easier.

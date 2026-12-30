@@ -1,12 +1,12 @@
-title: Rick 的 Shopify 笔记
-description: Shopify 独立站开发者 Rick，提供建站、主题定制、速度优化和店铺改版服务，也在这里分享实用的建站经验。
+title: Rick's Shopify Notes
+description: Shopify developer for store builds, theme customization, speed optimization, and redesigns, plus practical guides for merchants.
 url: https://rick-shopify.github.io
-lang: zh-CN
+lang: en
 timezone: Asia/Shanghai
 future: true
 
-# 联系方式：至少填写一项，填写后会显示在网站上
-contact_email: ""
+# Contact details. Empty fields are hidden.
+contact_email: "rickzhou.email@gmail.com"
 contact_wechat: ""
 
 permalink: /blog/:year/:month/:title.html

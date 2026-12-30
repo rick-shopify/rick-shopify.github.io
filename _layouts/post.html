@@ -4,8 +4,8 @@ layout: default
 <article>
   <header class="page-head post-head">
     <div class="narrow">
-      <a class="back" href="/blog.html">← 返回文章列表</a>
-      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span>{{ page.minutes | default: 5 }} 分钟阅读</span></div>
+      <a class="back" href="/blog.html">← Back to articles</a>
+      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time><span>{{ page.minutes | default: 5 }} min read</span></div>
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     </div>
@@ -14,8 +14,8 @@ layout: default
     <div class="prose" id="prose">
       {{ content }}
     </div>
-    <aside class="toc" id="toc" hidden aria-label="本文目录">
-      <p>本文目录</p>
+    <aside class="toc" id="toc" hidden aria-label="Table of contents">
+      <p>On this page</p>
       <ol></ol>
     </aside>
   </div>
@@ -25,13 +25,13 @@ layout: default
   <div class="author">
     <img src="/assets/favicon.svg" alt="" width="52" height="52">
     <div>
-      <strong>Rick · Shopify 开发者</strong>
-      <p>专注 Shopify 主题开发、网站改版和性能优化。<a href="/about.html">了解更多</a></p>
+      <strong>Rick · Shopify Developer</strong>
+      <p>I focus on Shopify theme development, redesigns, and performance. <a href="/about.html">More about me</a></p>
     </div>
   </div>
-  <nav class="pager" aria-label="上下篇">
-    {% if page.previous %}<a href="{{ page.previous.url }}"><small>上一篇</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-    {% if page.next %}<a class="next" href="{{ page.next.url }}"><small>下一篇</small>{{ page.next.title }}</a>{% endif %}
+  <nav class="pager" aria-label="More articles">
+    {% if page.previous %}<a href="{{ page.previous.url }}"><small>Previous</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url }}"><small>Next</small>{{ page.next.title }}</a>{% endif %}
   </nav>
 </div>
 {% include cta.html %}

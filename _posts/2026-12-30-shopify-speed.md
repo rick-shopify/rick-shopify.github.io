@@ -1,51 +1,51 @@
 ---
-title: Shopify 网站打开慢？我通常先查这 5 个地方
+title: "Slow Shopify store? The 5 places I check first"
 date: 2026-12-30 14:50:00 +0800
-categories: [性能与增长]
-description: 广告费花出去了，顾客却在加载时离开。这里是排查 Shopify 首屏速度的常见思路。
-minutes: 6
+categories: [Growth]
+description: "You paid for the click, but the shopper left before the page loaded. Here's how I investigate slow loading on Shopify."
+minutes: 5
 cover: b
 cover_text: Speed
 ---
 
-网站慢的损失很难直接看到。顾客点了广告，等了几秒还是白屏，转身就走，后台只会多一次跳出。
+The cost of a slow store is hard to see. A shopper clicks your ad, stares at a blank screen for a few seconds, and leaves. All you see is another bounce.
 
-做速度优化时，我最关注的指标是 **LCP（最大内容绘制）**，可以简单理解为“页面上最大的那块内容多久能显示出来”。Google 给出的良好标准是 2.5 秒以内。在多数店铺首页，这块内容就是首屏大图。
+The metric I watch most closely is **Largest Contentful Paint (LCP)**, roughly how long the biggest element on the page takes to appear. Google considers 2.5 seconds or less good. On most store homepages, that element is the hero image.
 
-## 1. 首屏大图被“懒加载”了
+## 1. The hero image is lazy-loaded
 
-懒加载的意思是图片快滚到屏幕里才开始下载，对页面下方的图片很有用。但如果首屏大图也开了懒加载，浏览器反而会推迟加载它。
+Lazy loading waits to download an image until it's near the viewport. That's great further down the page, but on the hero image it delays the very thing shoppers are waiting for.
 
-正确的做法是让首屏图片立即加载，并标记为高优先级。轮播图里只有第一张需要这样处理，后面几张可以晚点再下。
+Load the hero image immediately and give it high priority. In a slideshow, only the first slide needs this treatment.
 
-## 2. 图片尺寸和设备不匹配
+## 2. Image sizes don't match the device
 
-把一张 3000 像素宽的原图直接发给手机，既浪费流量又拖慢速度。Shopify 的图片服务支持按宽度输出不同尺寸，开发时要让浏览器根据屏幕挑选合适的那一张。
+Sending a 3,000-pixel-wide original to a phone wastes data and time. Shopify's image CDN can serve different widths, and the theme should let the browser pick the right one.
 
-反过来，尺寸给得太小，在高清屏上又会发糊。清晰和速度之间需要按实际显示宽度来定。
+Go too small, though, and images look blurry on high-resolution screens. The right balance depends on the size at which each image is actually displayed.
 
-## 3. 首屏放了自动播放的大视频
+## 3. A heavy autoplay video sits at the top
 
-视频很有感染力，代价也高。比较稳妥的处理是先显示一张轻量的封面图，等页面主要内容出来后再加载视频；手机端也可以考虑换成静态图。
+Video is engaging but expensive. A safer pattern is to show a lightweight poster image first and load the video after the main content. On mobile, a still image may be the better choice.
 
-## 4. 第三方插件和追踪脚本太多
+## 4. Too many apps and tracking scripts
 
-评价、弹窗、客服、推荐、各种广告像素，每个都会往页面里加代码。有些插件卸载后，代码还留在主题里。
+Reviews, pop-ups, chat, recommendations, and ad pixels all add code. Some apps leave code in your theme even after you uninstall them.
 
-我会把页面加载的第三方脚本列一张清单，逐个确认：
+I list every third-party script on the page and ask:
 
-- 还在用吗？不用的彻底删掉。
-- 每个页面都需要吗？只在用到的页面加载。
-- 必须马上加载吗？客服、评价这类可以延后。
+- Is it still in use? If not, remove it completely.
+- Is it needed on every page? Load it only where it's used.
+- Does it need to load right away? Chat and reviews can usually wait.
 
-## 5. 页面加载时跳来跳去
+## 5. The layout jumps while loading
 
-图片没预留位置、字体后加载、顶部突然插入一条公告，都会让内容往下跳，顾客容易点错。给图片写明宽高、给动态内容预留空间，就能解决大部分问题。
+Images without reserved space, late-loading fonts, and banners that suddenly appear all push content around and cause mis-taps. Setting image dimensions and reserving space for dynamic content fixes most of this.
 
-## 怎么判断优化有没有效果
+## Measuring the results
 
-单次跑分波动很大。我更建议看 Shopify 后台的网站性能报告，或者 Google Search Console 里的真实用户数据，按周对比趋势。
+A single test score can swing a lot. I prefer the web performance reports in the Shopify admin or real-user data in Google Search Console, compared week over week.
 
-> 优化速度的前提是不影响正常功能。为了分数砍掉关键的营销工具，往往得不偿失。
+> Speed work should protect what your store needs. Cutting an important marketing tool to chase a score rarely pays off.
 
-自己动手的话，可以先做两件事：清理不再使用的插件，检查首页第一张图是不是过大。
+To start on your own, remove apps you no longer use and check whether your first homepage image is oversized.

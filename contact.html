@@ -1,50 +1,50 @@
 ---
 layout: default
-title: 联系合作
-description: 联系 Rick，咨询 Shopify 建站、主题定制和网站优化。
+title: Contact
+description: Contact Rick about Shopify store builds, theme customization, and site optimization.
 ---
 <section class="page-head">
   <div class="wrap">
-    <p class="kicker">联系合作</p>
-    <h1>聊聊你的店铺</h1>
-    <p class="lead">不管是准备开新店，还是想改进现有网站，都欢迎来聊。</p>
+    <p class="kicker">Contact</p>
+    <h1>Let's talk about your store</h1>
+    <p class="lead">Whether you're starting from scratch or improving an existing store, I'd be glad to hear from you.</p>
   </div>
 </section>
 
 <section class="wrap section-tight contact">
   <div class="contact-box">
-    <h2>联系方式</h2>
+    <h2>Get in touch</h2>
     {% assign email = site.contact_email | default: '' | strip %}
     {% assign wechat = site.contact_wechat | default: '' | strip %}
     {% if email.size > 0 %}
     <div class="contact-row">
-      <div><small>邮箱</small><strong>{{ site.contact_email }}</strong></div>
-      <button type="button" class="copy" data-copy="{{ site.contact_email }}">复制</button>
+      <div><small>Email</small><strong>{{ email }}</strong></div>
+      <button type="button" class="copy" data-copy="{{ email }}">Copy</button>
     </div>
     {% endif %}
     {% if wechat.size > 0 %}
     <div class="contact-row">
-      <div><small>微信</small><strong>{{ site.contact_wechat }}</strong></div>
-      <button type="button" class="copy" data-copy="{{ site.contact_wechat }}">复制</button>
+      <div><small>WeChat</small><strong>{{ wechat }}</strong></div>
+      <button type="button" class="copy" data-copy="{{ wechat }}">Copy</button>
     </div>
     {% endif %}
     {% if email.size > 0 %}
-    <a class="btn btn-accent" href="mailto:{{ site.contact_email }}?subject=Shopify 建站咨询">发送邮件</a>
+    <a class="btn btn-accent" href="mailto:{{ email }}?subject=Shopify%20project%20inquiry">Send an email</a>
     {% endif %}
     {% if email.size == 0 and wechat.size == 0 %}
-    <p>联系方式即将公布，请稍后再来。</p>
+    <p>Contact details are coming soon.</p>
     {% endif %}
   </div>
 
   <div class="brief">
-    <h2>可以先准备这些信息</h2>
-    <p>有多少说多少就行，没想清楚的部分我们可以一起梳理。</p>
+    <h2>Helpful details to include</h2>
+    <p>Share whatever you have. We can work out the rest together.</p>
     <ul class="checklist">
-      <li>你卖什么产品，主要面向哪些国家或地区</li>
-      <li>是新建网站，还是改造现有店铺（附上网址）</li>
-      <li>大概有多少个商品，有没有喜欢的参考网站</li>
-      <li>必须实现的功能，例如订阅、套装、多语言</li>
-      <li>期望的上线时间和预算范围</li>
+      <li>What you sell and which countries you target</li>
+      <li>Whether it's a new store or an existing one (include the URL)</li>
+      <li>Roughly how many products you have, and any sites you like</li>
+      <li>Must-have features such as subscriptions, bundles, or multiple languages</li>
+      <li>Your target launch date and budget range</li>
     </ul>
   </div>
 </section>

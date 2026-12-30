@@ -1,67 +1,67 @@
 ---
-title: 找人做 Shopify 建站前，先想清楚这 6 件事
+title: "6 things to decide before hiring a Shopify developer"
 date: 2026-12-30 15:00:00 +0800
-categories: [建站指南]
-description: 预算、主题、页面和后续维护，开工前把这些问题理顺，能省下不少返工的钱和时间。
-minutes: 6
+categories: [Store Setup]
+description: "Sorting out budget, theme, pages, and maintenance before you start saves time and costly rework."
+minutes: 5
 cover: a
 cover_text: Start
 ---
 
-很多商家找开发时，第一句话是“帮我做一个 Shopify 网站，多少钱”。这个问题很难直接回答，因为同样叫建站，有人只需要把模板配好，有人需要一整套定制页面。
+Many merchants open with the same question: "How much does a Shopify store cost?" It's hard to answer on the spot. One store only needs a well-configured theme, while another needs a full set of custom pages.
 
-下面这 6 件事，建议在询价之前先过一遍。
+Think through these six points before you ask for quotes.
 
-## 1. 你的店铺靠什么卖货
+## 1. How your store sells
 
-卖单品爆款和卖几百个 SKU，网站结构完全不同。
+A single hero product and a catalog of hundreds of SKUs need very different sites.
 
-- **单品或少品类**：重点放在商品详情页和落地页，把卖点、评价、使用场景讲透。
-- **多品类**：重点放在导航、筛选和站内搜索，让顾客尽快找到想要的东西。
-- **高客单价、参数复杂**：需要对比表、选购指南和更充分的信任信息。
+- **One product or a small range:** Put your effort into product and landing pages that explain the benefits, show reviews, and demonstrate use.
+- **A broad catalog:** Focus on navigation, filters, and search so shoppers find what they want quickly.
+- **Expensive or technical products:** Add comparison tables, buying guides, and stronger trust signals.
 
-先确定自己属于哪一类，再谈页面长什么样。
+Decide which one you are before discussing how pages should look.
 
-## 2. 用现成主题还是定制开发
+## 2. Ready-made theme or custom build
 
-我的建议通常是从成熟主题起步，只在真正影响成交的地方做定制。
+I usually recommend starting with a proven theme and customizing only where it affects sales.
 
-| 方式 | 适合谁 | 特点 |
+| Approach | Best for | Trade-off |
 | --- | --- | --- |
-| 现成主题 + 配置 | 刚起步、验证市场 | 上线快，成本低 |
-| 现成主题 + 局部定制 | 大多数成长中的品牌 | 兼顾成本和品牌感 |
-| 整套定制主题 | 有稳定销量和明确设计要求 | 自由度最高，维护投入也最大 |
+| Ready-made theme | New stores testing a market | Fast and affordable |
+| Theme with targeted customization | Most growing brands | Balances cost and brand identity |
+| Fully custom theme | Established stores with specific design needs | Most freedom, highest upkeep |
 
-## 3. 哪些内容你以后要自己改
+## 3. What you'll want to edit yourself
 
-这一条最容易被忽略。首页横幅、活动文案、推荐商品、公告栏，这些几乎每周都会动。
+This is the point people most often overlook. Homepage banners, campaign copy, featured products, and announcement bars can change every week.
 
-Shopify 的主题支持把页面拆成一个个模块（Section），每个模块都能在后台替换文字、图片和商品。验收时可以亲自试一下：**不找开发，你能不能在五分钟内换掉首页横幅？**
+Shopify themes let developers split pages into sections whose text, images, and products you can edit in the admin. Before signing off, try it yourself: **can you swap the homepage banner in five minutes without a developer?**
 
-## 4. 手机端是不是认真做过
+## 4. Whether mobile got real attention
 
-不少店铺的大部分访客来自手机。只把电脑版缩小是不够的，要看这几个细节：
+For many stores, most visitors arrive on a phone. Shrinking the desktop layout isn't enough. Check that:
 
-- 首屏能不能看到核心卖点和购买入口
-- 按钮够不够大，弹窗会不会挡住内容
-- 加入购物车后，顾客知不知道下一步去哪
+- The first screen shows your main benefit and a way to shop.
+- Buttons are easy to tap and pop-ups don't block content.
+- After adding to cart, shoppers know what to do next.
 
-如果有设计稿，最好电脑和手机各出一版，平板端也要检查。
+If you're commissioning designs, ask for both desktop and mobile versions, and review tablet too.
 
-## 5. 上线前的基础工作有没有包含在内
+## 5. Which launch essentials are included
 
-页面之外，还有一批看不见但很关键的设置：域名、支付、运费、税费、政策页面、订单通知邮件、搜索引擎收录设置，以及 Google 和 Meta 的广告追踪。
+Beyond the pages, there's a list of less visible work: domain, payments, shipping, taxes, policy pages, order emails, search engine settings, and Google and Meta ad tracking.
 
-报价时问清楚这些由谁负责，能避免上线当天才发现漏项。
+Confirm who owns each item when you get a quote, so nothing turns up missing on launch day.
 
-## 6. 上线之后谁来维护
+## 6. Who maintains the store afterward
 
-网站上线只是开始。提前确认三件事：
+Launch is the beginning. Agree on three things early:
 
-1. 店铺和域名的所有权在你自己名下。
-2. 开发方提供操作说明，讲清楚常用内容怎么改、活动怎么下线。
-3. 后续修改按什么方式计费。
+1. The store and domain are registered in your name.
+2. The developer provides instructions for routine edits and for taking campaigns down.
+3. You know how future changes will be billed.
 
-> 一个实用的判断标准：好的建站方案会告诉你哪些功能现在可以先不做。
+> A good sign: a solid proposal tells you which features you can skip for now.
 
-如果你正在准备开店，可以先把产品、目标市场和一两个喜欢的参考网站整理出来，沟通效率会高很多。
+If you're preparing to launch, gather your product list, target markets, and one or two sites you like. It makes the first conversation far more productive.

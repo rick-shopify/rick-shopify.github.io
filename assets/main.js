@@ -1,4 +1,4 @@
-// 文章分类筛选
+// Category filter
 const filters = document.querySelectorAll('.filter');
 filters.forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -9,20 +9,20 @@ filters.forEach((btn) => {
   });
 });
 
-// 复制联系方式
+// Copy contact details
 document.querySelectorAll('[data-copy]').forEach((btn) => {
   btn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(btn.dataset.copy);
-      btn.textContent = '已复制';
+      btn.textContent = 'Copied';
     } catch (e) {
-      btn.textContent = '请手动复制';
+      btn.textContent = 'Copy manually';
     }
-    setTimeout(() => { btn.textContent = '复制'; }, 1800);
+    setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
   });
 });
 
-// 文章目录
+// Table of contents
 const toc = document.getElementById('toc');
 const headings = [...document.querySelectorAll('#prose h2')];
 if (toc && headings.length > 1) {

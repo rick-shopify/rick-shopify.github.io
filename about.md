@@ -1,38 +1,38 @@
 ---
 layout: page
-title: 关于我
+title: About me
 kicker: About
-lead: 我是 Rick，一名专注 Shopify 独立站的开发者。
-description: 了解 Shopify 开发者 Rick 的经验、擅长方向和工作方式。
+lead: "I'm Rick, a developer focused on Shopify storefronts."
+description: "Learn about Rick's Shopify experience, skills, and way of working."
 ---
 
-我长期在品牌独立站团队做 Shopify 开发，日常打交道的是运营、设计、产品和 SEO 同事。这段经历让我很清楚一件事：商家要的网站，上线那天好看只是及格，之后每个月的上新、活动和改版都能顺畅进行，才算真正好用。
+I've spent years building Shopify storefronts on an in-house e-commerce team, working closely with marketers, designers, product managers, and SEO specialists. That taught me something simple: looking good on launch day is the minimum. A store is only truly useful when product launches, campaigns, and updates stay easy month after month.
 
-## 我做过哪些事
+## What I've worked on
 
-- **整站改版**：参与过品牌主站的整体重构，负责过商品详情页、集合页、购物车等核心购物页面，以及大量内容页的迁移。
-- **多市场站点**：维护多个国家和地区的站点，处理过代码同步、多语言本地化和跨店铺内容迁移。
-- **营销活动**：开发过大促专题页、组合套装、赠品、订阅购买、互动抽奖和会员相关页面。
-- **速度与体验**：持续跟进网站加载速度，做过首屏优化、移动端适配和无障碍改进。
-- **搜索与数据**：处理技术 SEO、失效链接和重定向，接入并排查过广告追踪和站内埋点。
-- **定制开发**：参与开发店铺自用的 Shopify 应用，也写过不少批量处理和迁移店铺数据的工具。
+- **Full store redesigns.** I contributed to a complete rebuild of a brand's flagship store, developing core shopping pages such as product, collection, and cart pages and migrating a large number of content pages.
+- **Multi-market stores.** I've maintained stores across several countries and regions, handling code syncs, localization, and content migration between stores.
+- **Marketing campaigns.** I've built sale landing pages, bundles, free gifts, subscription purchasing, interactive giveaways, and loyalty pages.
+- **Speed and usability.** I track site performance over time and have improved above-the-fold loading, mobile layouts, and accessibility.
+- **Search and tracking.** I handle technical SEO, broken links, and redirects, and I've implemented and debugged ad pixels and on-site analytics.
+- **Custom development.** I've contributed to custom Shopify apps for internal teams and written tools that update and migrate store data in bulk.
 
-## 我擅长的技术
+## Skills
 
-| 方向 | 常用技术 |
+| Area | Tools and technologies |
 | --- | --- |
-| 主题开发 | Liquid、HTML、CSS、JavaScript、Online Store 2.0 |
-| 商品与内容数据 | Metafields、Metaobjects、JSON 模板 |
-| 接口与自动化 | Admin API、Storefront API、Node.js、Shopify Flow |
-| 应用与扩展 | React、TypeScript、Shopify Functions、Checkout 扩展 |
-| 体验与增长 | Core Web Vitals、技术 SEO、结构化数据、无障碍、广告 Pixel |
+| Theme development | Liquid, HTML, CSS, JavaScript, Online Store 2.0 |
+| Product and content data | Metafields, metaobjects, JSON templates |
+| APIs and automation | Admin API, Storefront API, Node.js, Shopify Flow |
+| Apps and extensions | React, TypeScript, Shopify Functions, checkout extensions |
+| Experience and growth | Core Web Vitals, technical SEO, structured data, accessibility, ad pixels |
 
-## 我的工作方式
+## How I work
 
-**先判断值不值得做。** 能用 Shopify 自带功能或现成插件解决的，我会直接告诉你，不为了开发而开发。
+**I check whether it's worth building.** If a built-in Shopify feature or an existing app solves the problem, I'll tell you.
 
-**把日常修改留给你。** 文字、图片、商品和颜色尽量做成后台可配置，交付时附上简短的操作说明。
+**Everyday edits stay in your hands.** Text, images, products, and colors are editable in the admin wherever practical, and I include a short how-to guide.
 
-**改动先在预览里看。** 涉及线上店铺的修改，会先在副本主题或测试环境完成，确认没问题再发布。
+**Changes are previewed first.** Work on a live store happens in a duplicate theme or test environment and goes live only after you approve it.
 
-**尊重客户隐私。** 过往项目的品牌、数据和业务细节我不会公开，你的项目也一样。
+**Client privacy comes first.** I don't share the brands, data, or business details of past projects, and yours will get the same treatment.

@@ -1,45 +1,45 @@
-# Rick 的 Shopify 笔记
+# Rick's Shopify Notes
 
-网站地址：https://rick-shopify.github.io
+Live site: https://rick-shopify.github.io
 
-## 联系方式
+## Contact details
 
-在 `_config.yml` 中填写 `contact_email` 或 `contact_wechat`，留空的一项不会显示。
+Set `contact_email` or `contact_wechat` in `_config.yml`. Empty fields are hidden.
 
-## 发布新文章
+## Publishing an article
 
-在 `_posts` 目录新建文件，文件名格式为 `年-月-日-英文标题.md`，例如 `2027-01-05-liquid-tips.md`：
+Create a file in `_posts` named `YYYY-MM-DD-title.md`, for example `2027-01-05-liquid-tips.md`:
 
 ```markdown
 ---
-title: 文章标题
-categories: [建站指南]
-description: 显示在卡片和标题下方的一句话简介
+title: "Article title"
+categories: [Store Setup]
+description: "One-sentence summary shown on cards and under the title"
 minutes: 5
 cover: a
 cover_text: Guide
 ---
 
-## 小标题
+## Heading
 
-正文。
+Body text.
 ```
 
-- `cover` 可选 `a` 到 `f`，对应六种封面配色；`cover_text` 是封面上的短词。
-- 提交到 `main` 分支后，一两分钟网站会自动更新。
+- `cover` accepts `a` through `f` for six color schemes. `cover_text` is the short word on the cover.
+- After you commit to `main`, the site updates within a couple of minutes.
 
-## 注意：Liquid 代码
+## Liquid code in articles
 
-文章里写 Shopify Liquid 代码时，需要用 raw 标签包起来，否则可能导致构建失败：
+Wrap Shopify Liquid code in raw tags, or the build may fail:
 
     {% raw %}
     {{ product.title }}
     {% endraw %}
 
-## 修改站点内容
+## Editing site content
 
-- 网站名称、简介、联系方式：`_config.yml`
-- 首页文案和服务：`index.html`
-- 关于页面：`about.md`
-- 联系页面：`contact.html`
-- 样式：`assets/style.css`
+- Site name, description, contact details: `_config.yml`
+- Homepage copy and services: `index.html`
+- About page: `about.md`
+- Contact page: `contact.html`
+- Styles: `assets/style.css`

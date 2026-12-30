@@ -1,6 +1,6 @@
 # Rick 的 Shopify 笔记
 
-博客地址：https://rick-zjw.github.io
+博客地址：https://rick-shopify.github.io
 
 ## 发布新文章
 

@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14162b">
   <meta name="google-site-verification" content="LNDjRyFE74TC76XjjPZlSXsqT4--2K1uVtcAYxQorik" />
-  {% seo %}
+  {% include seo.html %}
   {% feed_meta %}
+  <link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
@@ -16,10 +18,11 @@
     <div class="wrap header-inner">
       <a class="brand" href="/"><img src="/assets/favicon.svg" alt="" width="34" height="34"><span>{{ site.title }}</span></a>
       <nav class="nav" aria-label="Main">
-        <a href="/#services">Services</a>
+        <a href="/services/">Services</a>
+        <a href="/work/">Work</a>
         <a href="/blog.html">Articles</a>
         <a href="/about.html">About</a>
-        <a class="btn btn-small" href="/contact.html">Hire me</a>
+        <a class="btn btn-small" href="/contact.html" data-track="cta-header">Hire me</a>
       </nav>
     </div>
   </header>
@@ -33,16 +36,26 @@
       <div>
         <strong>{{ site.title }}</strong>
         <p>Independent developer site. Not affiliated with Shopify.</p>
+        <p>© {{ site.time | date: "%Y" }} Rick</p>
       </div>
+      <nav aria-label="Services">
+        {% assign services = site.services | sort: 'order' %}
+        {% for s in services %}<a href="{{ s.url }}">{{ s.label }}</a>{% endfor %}
+      </nav>
       <nav aria-label="Footer">
+        <a href="/work/">Work</a>
         <a href="/blog.html">Articles</a>
         <a href="/about.html">About</a>
         <a href="/contact.html">Contact</a>
         <a href="/feed.xml">RSS</a>
       </nav>
-      <p>© {{ site.time | date: "%Y" }} Rick</p>
     </div>
   </footer>
   <script src="/assets/main.js?v={{ site.time | date: '%s' }}" defer></script>
+  {% if page.demo %}<script src="/assets/demo.js?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+  {% assign cf = site.cloudflare_analytics_token | default: '' | strip %}
+  {% assign gc = site.goatcounter_code | default: '' | strip %}
+  {% if cf.size > 0 %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cf }}"}'></script>{% endif %}
+  {% if gc.size > 0 %}<script data-goatcounter="https://{{ gc }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>

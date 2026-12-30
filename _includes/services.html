@@ -1,0 +1,13 @@
+<div class="services">
+  {% assign services = site.services | sort: 'order' %}
+  {% for s in services %}
+  {% unless s.url == page.url %}
+  <a class="service" href="{{ s.url }}">
+    <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">{{ s.icon }}</svg></span>
+    <h3>{{ s.label }}</h3>
+    <p>{{ s.summary }}</p>
+    <span class="more">Learn more<span class="sr"> about {{ s.label }}</span> <i aria-hidden="true">→</i></span>
+  </a>
+  {% endunless %}
+  {% endfor %}
+</div>

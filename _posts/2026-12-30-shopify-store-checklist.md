@@ -3,7 +3,11 @@ title: "6 things to decide before hiring a Shopify developer"
 date: 2026-12-30 07:00:00 +0000
 categories: [Store Setup]
 description: "Sorting out budget, theme, pages, and maintenance before you start saves time and costly rework."
-minutes: 5
+seo_title: "Hiring a Shopify Developer: 6 Things to Decide First"
+image: /assets/og/shopify-store-checklist.png
+services: [shopify-store-setup, shopify-theme-customization]
+related: [apps-or-custom, shopify-speed, redesign-migration]
+minutes: 4
 cover: a
 cover_text: Start
 ---
@@ -24,7 +28,7 @@ Decide which one you are before discussing how pages should look.
 
 ## 2. Ready-made theme or custom build
 
-I usually recommend starting with a proven theme and customizing only where it affects sales.
+I usually recommend starting with a proven theme and [customizing only where it affects sales](/services/shopify-theme-customization/).
 
 | Approach | Best for | Trade-off |
 | --- | --- | --- |
@@ -64,4 +68,4 @@ Launch is the beginning. Agree on three things early:
 
 > A good sign: a solid proposal tells you which features you can skip for now.
 
-If you're preparing to launch, gather your product list, target markets, and one or two sites you like. It makes the first conversation far more productive.
+If you're preparing to launch, see what my [Shopify store setup service](/services/shopify-store-setup/) covers, or gather your product list, target markets, and one or two sites you like. It makes the first conversation far more productive.

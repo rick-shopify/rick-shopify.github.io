@@ -1,13 +1,22 @@
 title: Rick's Shopify Notes
-description: Shopify developer for store builds, theme customization, speed optimization, and redesigns, plus practical guides for merchants.
+description: Freelance Shopify developer for store setup, theme customization, speed optimization, and redesigns. Get a fast store your team can edit.
 url: https://rick-shopify.github.io
 lang: en
 timezone: Etc/UTC
 future: true
+author: Rick
 
 # Contact details. Empty fields are hidden.
 contact_email: "rickzhou.email@gmail.com"
 contact_wechat: ""
+
+# Optional form backend URL (e.g. https://formspree.io/f/xxxx).
+# When empty, the form opens the visitor's email app with the message filled in.
+form_endpoint: ""
+
+# Optional analytics. Fill in one value to enable.
+cloudflare_analytics_token: ""
+goatcounter_code: ""
 
 permalink: /blog/:year/:month/:title.html
 
@@ -16,10 +25,13 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
+collections:
+  services:
+    output: true
+    permalink: /services/:name/
+
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-sitemap
 
 defaults:
   - scope:
@@ -27,6 +39,11 @@ defaults:
       type: posts
     values:
       layout: post
+  - scope:
+      path: ""
+      type: services
+    values:
+      layout: service
 
 exclude:
   - README.md

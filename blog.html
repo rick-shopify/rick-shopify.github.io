@@ -1,12 +1,13 @@
 ---
 layout: default
-title: All articles
-description: Practical advice for merchants on building, running, and improving a Shopify store.
+title: Shopify guides for merchants
+seo_title: "Shopify Guides & Tips for Merchants | Rick"
+description: "Practical Shopify guides for merchants on store setup, theme customization, site speed, redesigns, and selling internationally."
 ---
 <section class="page-head">
   <div class="wrap">
-    <p class="kicker">Articles</p>
-    <h1>All articles</h1>
+    {% include crumbs.html %}
+    <h1>Shopify guides for merchants</h1>
     <p class="lead">{{ page.description }}</p>
   </div>
 </section>
@@ -17,6 +18,7 @@ description: Practical advice for merchants on building, running, and improving 
     <button type="button" class="filter" data-filter="{{ category[0] }}" aria-pressed="false">{{ category[0] }}</button>
     {% endfor %}
   </div>
+  <h2 class="sr">All articles</h2>
   <div class="cards">
     {% for post in site.posts %}
       {% include card.html post=post %}

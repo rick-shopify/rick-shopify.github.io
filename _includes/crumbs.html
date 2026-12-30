@@ -1,0 +1,5 @@
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true">/</span>
+  {% if include.parent %}<a href="{{ include.href }}">{{ include.parent }}</a><span aria-hidden="true">/</span>{% endif %}
+  <span aria-current="page">{{ page.label | default: page.title }}</span>
+</nav>

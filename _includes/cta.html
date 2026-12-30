@@ -1,9 +1,9 @@
 <section class="wrap cta-wrap">
   <div class="cta">
     <div>
-      <h2>Launching a Shopify store or improving one?</h2>
+      <h2>{{ include.heading | default: "Launching a Shopify store or improving one?" }}</h2>
       <p>Tell me about your products and goals. I'll help you figure out the right approach.</p>
     </div>
-    <a class="btn btn-accent" href="/contact.html">Discuss your project →</a>
+    <a class="btn btn-accent" href="/contact.html{% if include.service %}?service={{ include.service }}{% endif %}" data-track="cta-footer">Discuss your project →</a>
   </div>
 </section>

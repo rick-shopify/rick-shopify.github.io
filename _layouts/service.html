@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<section class="page-head">
+  <div class="narrow">
+    {% include crumbs.html parent="Services" href="/services/" %}
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+    <div class="actions"><a class="btn" href="/contact.html?service={{ page.slug }}" data-track="cta-service">Get a quote</a></div>
+  </div>
+</section>
+
+<div class="post-layout">
+  <div class="prose" id="prose">
+    {{ content }}
+    <h2 id="faq">Frequently asked questions</h2>
+    <div class="faq">
+      {% for q in page.faq %}
+      <details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+      {% endfor %}
+    </div>
+  </div>
+  <aside class="toc" id="toc" hidden aria-label="Table of contents">
+    <p>On this page</p>
+    <ol></ol>
+  </aside>
+</div>
+
+{% assign related = "" | split: "" %}
+{% for post in site.posts %}{% if post.services contains page.slug %}{% assign related = related | push: post %}{% endif %}{% endfor %}
+{% if related.size > 0 %}
+<section class="wrap related">
+  <h2>Related reading</h2>
+  <div class="cards">
+    {% for post in related limit: 3 %}{% include card.html post=post %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% include cta.html heading=page.cta service=page.slug %}

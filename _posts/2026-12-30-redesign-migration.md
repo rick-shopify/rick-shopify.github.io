@@ -3,7 +3,11 @@ title: "Traffic or sales dropped after a redesign? Look here first"
 date: 2026-12-30 06:20:00 +0000
 categories: [Growth]
 description: "Search indexing, ad tracking, and legacy features are easy to lose in a theme switch. Includes a pre-launch checklist."
-minutes: 5
+seo_title: "Traffic Drop After a Shopify Redesign? What to Check"
+image: /assets/og/redesign-migration.png
+services: [shopify-redesign]
+related: [multi-market, shopify-speed, shopify-store-checklist]
+minutes: 4
 cover: e
 cover_text: Revamp
 ---
@@ -20,7 +24,7 @@ A theme that has been live for a few years collects a lot of history:
 - Code snippets inserted by apps
 - Entry points for customer support and marketing tools
 
-I turn these into a checklist and mark each one to keep, replace, or retire. That time up front is almost always less than firefighting after launch.
+I turn these into a checklist and mark each one to keep, replace, or retire. That time up front is almost always less than firefighting after launch, which is why every [redesign project](/services/shopify-redesign/) I take on starts here.
 
 ## Protect your search traffic
 
@@ -47,7 +51,7 @@ Reporting purchases through Shopify's official channel apps or Customer Events p
 
 ## Migrate in stages and test first
 
-For large volumes of pages or product data, use scripts to export and import, and do a trial run in a development store. Before any bulk write, preview exactly what will change.
+For large volumes of pages or product data, use scripts to export and import, and do a trial run in a development store. Before any bulk write, preview exactly what will change. The same care applies when [copying a store for a new market](/blog/2026/12/multi-market.html).
 
 ## Launch checklist
 

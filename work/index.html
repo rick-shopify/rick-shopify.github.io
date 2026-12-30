@@ -1,0 +1,93 @@
+---
+layout: default
+title: Work samples
+seo_title: "Shopify Development Work Samples & Live Demos | Rick"
+description: "Try interactive Shopify-style storefront demos: bundle pricing with variants, a merchant-editable theme section, and a product comparison table."
+permalink: /work/
+demo: true
+---
+<section class="page-head">
+  <div class="wrap">
+    {% include crumbs.html %}
+    <h1>Work samples</h1>
+    <p class="lead">Client projects stay confidential, so here are interactive demos built for a fictional coffee brand. They show the kind of storefront features I build in Shopify themes.</p>
+  </div>
+</section>
+
+<div class="wrap demos">
+  <section class="demo" id="bundle-demo">
+    <div class="demo-copy">
+      <p class="kicker">Demo 01 · Concept</p>
+      <h2>Bundle pricing on the product page</h2>
+      <p><strong>The problem:</strong> automatic discounts often appear only at checkout, so shoppers never see the deal while deciding.</p>
+      <p><strong>The approach:</strong> show tiered pricing up front and keep price, savings, and availability in sync when the variant changes.</p>
+      <p><strong>In Shopify:</strong> a theme block driven by variant data and metafields, matched to the store's discount rules.</p>
+      <a class="link" href="/services/shopify-landing-pages/">Campaign landing pages →</a>
+    </div>
+    <div class="stage">
+      <div class="pdp">
+        <div class="pdp-art" id="pdp-art"><span class="bag"><b id="pdp-art-label">Morning</b></span></div>
+        <div>
+          <h3>Small-batch coffee</h3>
+          <p class="price"><span id="pdp-price">$18.00</span> <s id="pdp-was"></s></p>
+          <fieldset><legend>Roast</legend><div class="opts" id="pdp-roast"></div></fieldset>
+          <fieldset><legend>Quantity</legend><div class="tiers" id="pdp-tiers"></div></fieldset>
+          <button type="button" class="btn wide" id="pdp-add">Add to cart</button>
+          <p class="hint" id="pdp-msg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo flip" id="editor-demo">
+    <div class="demo-copy">
+      <p class="kicker">Demo 02 · Concept</p>
+      <h2>A section your team can edit</h2>
+      <p><strong>The problem:</strong> every banner change needs a developer, or too many settings make the page easy to break.</p>
+      <p><strong>The approach:</strong> expose a focused set of controls with safe presets, so each combination still looks right.</p>
+      <p><strong>In Shopify:</strong> a custom section with schema settings and blocks in the theme editor.</p>
+      <a class="link" href="/services/shopify-theme-customization/">Theme customization →</a>
+    </div>
+    <div class="stage editor">
+      <div class="panel">
+        <label>Heading<input id="ed-title" maxlength="40" value="Fresh roasts, every week"></label>
+        <label>Color scheme
+          <select id="ed-theme"><option value="sand">Sand</option><option value="forest">Forest</option><option value="night">Night</option></select>
+        </label>
+        <label>Layout
+          <select id="ed-layout"><option value="split">Split</option><option value="center">Centered</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="ed-badge" checked> Show badge</label>
+      </div>
+      <div class="ed-preview sand split" id="ed-preview">
+        <div>
+          <span class="ed-badge" id="ed-badge-out">New season</span>
+          <p class="ed-h" id="ed-title-out">Fresh roasts, every week</p>
+          <span class="ed-btn">Shop coffee</span>
+        </div>
+        <span class="cup" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo" id="compare-demo">
+    <div class="demo-copy">
+      <p class="kicker">Demo 03 · Concept</p>
+      <h2>Product comparison table</h2>
+      <p><strong>The problem:</strong> when products look alike, shoppers bounce between tabs and give up.</p>
+      <p><strong>The approach:</strong> let shoppers pick two products and hide the specs they share.</p>
+      <p><strong>In Shopify:</strong> specs stored once as product metafields and rendered by a reusable section.</p>
+      <a class="link" href="/services/custom-shopify-development/">Custom development →</a>
+    </div>
+    <div class="stage">
+      <div class="form-row">
+        <label>First brewer<select id="cmp-a"></select></label>
+        <label>Second brewer<select id="cmp-b"></select></label>
+      </div>
+      <label class="check"><input type="checkbox" id="cmp-diff"> Only show differences</label>
+      <table class="cmp"><thead><tr><th scope="col">Spec</th><th scope="col" id="cmp-ha"></th><th scope="col" id="cmp-hb"></th></tr></thead><tbody id="cmp-body"></tbody></table>
+    </div>
+  </section>
+</div>
+
+{% include cta.html heading="Want something like this in your store?" %}

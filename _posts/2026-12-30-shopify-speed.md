@@ -3,7 +3,11 @@ title: "Slow Shopify store? The 5 places I check first"
 date: 2026-12-30 06:50:00 +0000
 categories: [Growth]
 description: "You paid for the click, but the shopper left before the page loaded. Here's how I investigate slow loading on Shopify."
-minutes: 5
+seo_title: "Slow Shopify Store? 5 Things to Check First"
+image: /assets/og/shopify-speed.png
+services: [shopify-speed-optimization]
+related: [apps-or-custom, sale-landing-page, redesign-migration]
+minutes: 4
 cover: b
 cover_text: Speed
 ---
@@ -30,7 +34,7 @@ Video is engaging but expensive. A safer pattern is to show a lightweight poster
 
 ## 4. Too many apps and tracking scripts
 
-Reviews, pop-ups, chat, recommendations, and ad pixels all add code. Some apps leave code in your theme even after you uninstall them.
+Reviews, pop-ups, chat, recommendations, and ad pixels all add code. Some apps leave code in your theme even after you uninstall them. It's also worth asking [whether each app is still needed](/blog/2026/12/apps-or-custom.html).
 
 I list every third-party script on the page and ask:
 
@@ -48,4 +52,4 @@ A single test score can swing a lot. I prefer the web performance reports in the
 
 > Speed work should protect what your store needs. Cutting an important marketing tool to chase a score rarely pays off.
 
-To start on your own, remove apps you no longer use and check whether your first homepage image is oversized.
+To start on your own, remove apps you no longer use and check whether your first homepage image is oversized. If you'd rather hand it off, take a look at my [Shopify speed optimization service](/services/shopify-speed-optimization/).

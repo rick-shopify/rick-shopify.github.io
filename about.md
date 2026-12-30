@@ -1,22 +1,24 @@
 ---
 layout: page
-title: About me
-kicker: About
+title: About Rick
+seo_title: "About Rick, Freelance Shopify Developer"
 lead: "I'm Rick, a developer focused on Shopify storefronts."
-description: "Learn about Rick's Shopify experience, skills, and way of working."
+description: "Meet Rick, a freelance Shopify developer working on theme development, store performance, and custom storefront features."
 ---
 
 I build and improve Shopify stores. Looking good on launch day is the minimum. A store is only truly useful when product launches, campaigns, and updates stay easy month after month.
 
 ## What I work on
 
-- **Storefronts.** Homepages, product pages, collection pages, and carts that work well on every screen.
-- **Redesigns.** Updating an existing store while keeping its content and key features intact.
-- **Campaigns.** Landing pages and promotional sections your team can reuse.
-- **International selling.** Storefronts that support more than one language or market.
-- **Speed and usability.** Faster loading, cleaner mobile layouts, and better accessibility.
+- **[Storefronts](/services/shopify-store-setup/).** Homepages, product pages, collection pages, and carts that work well on every screen.
+- **[Theme customization](/services/shopify-theme-customization/).** Sections and layouts built around your brand.
+- **[Redesigns and international selling](/services/shopify-redesign/).** Updating an existing store or adapting it for more than one market.
+- **[Campaigns](/services/shopify-landing-pages/).** Landing pages and promotional sections your team can reuse.
+- **[Speed and usability](/services/shopify-speed-optimization/).** Faster loading, cleaner mobile layouts, and better accessibility.
 - **Search and tracking.** Technical SEO and reliable analytics and ad tracking.
-- **Custom features.** Tailored functionality and automation for work that takes too long by hand.
+- **[Custom features](/services/custom-shopify-development/).** Tailored functionality and automation for work that takes too long by hand.
+
+You can try a few examples on the [work page](/work/).
 
 ## Skills
 

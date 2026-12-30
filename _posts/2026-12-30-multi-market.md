@@ -3,7 +3,11 @@ title: "Taking your Shopify store global? Translation is only step one"
 date: 2026-12-30 06:10:00 +0000
 categories: [Conversion]
 description: "Common pitfalls with languages, currencies, and multiple storefronts, and how to keep every market in sync."
-minutes: 5
+seo_title: "Shopify International Expansion: Beyond Translation"
+image: /assets/og/multi-market.png
+services: [shopify-redesign, shopify-store-setup]
+related: [redesign-migration, shopify-store-checklist, apps-or-custom]
+minutes: 4
 cover: f
 cover_text: Global
 ---
@@ -51,3 +55,5 @@ A better approach is one shared base theme, with market differences kept in sett
 When copying pages between stores, remember that images, videos, and product references don't exist in the new store until you migrate or replace them.
 
 > Tidy up your main store's content structure before expanding. Every market after that gets easier.
+
+If expansion coincides with a new look, review the [redesign checklist](/blog/2026/12/redesign-migration.html) or see how I handle [Shopify redesigns and new markets](/services/shopify-redesign/).

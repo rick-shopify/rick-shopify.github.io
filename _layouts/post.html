@@ -4,8 +4,8 @@ layout: default
 <article>
   <header class="page-head post-head">
     <div class="narrow">
-      <a class="back" href="/blog.html">← Back to articles</a>
-      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time><span>{{ page.minutes | default: 5 }} min read</span></div>
+      {% include crumbs.html parent="Articles" href="/blog.html" %}
+      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><span>By <a href="/about.html" rel="author">Rick</a></span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time><span>{{ page.minutes | default: 5 }} min read</span></div>
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     </div>
@@ -21,17 +21,31 @@ layout: default
   </div>
 </article>
 
+{% assign primary = nil %}
+{% assign first_slug = page.services | first %}
+{% for s in site.services %}{% if s.slug == first_slug %}{% assign primary = s %}{% endif %}{% endfor %}
+
 <div class="narrow">
   <div class="author">
-    <img src="/assets/favicon.svg" alt="" width="52" height="52">
+    <img src="/assets/favicon.svg" alt="" width="52" height="52" loading="lazy">
     <div>
       <strong>Rick · Shopify Developer</strong>
       <p>I focus on Shopify theme development, redesigns, and performance. <a href="/about.html">More about me</a></p>
     </div>
   </div>
-  <nav class="pager" aria-label="More articles">
-    {% if page.previous %}<a href="{{ page.previous.url }}"><small>Previous</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-    {% if page.next %}<a class="next" href="{{ page.next.url }}"><small>Next</small>{{ page.next.title }}</a>{% endif %}
-  </nav>
 </div>
+
+<section class="wrap related">
+  <h2>Keep reading</h2>
+  <div class="cards">
+    {% for slug in page.related %}
+      {% for post in site.posts %}{% if post.slug == slug %}{% include card.html post=post %}{% endif %}{% endfor %}
+    {% endfor %}
+  </div>
+</section>
+
+{% if primary %}
+{% include cta.html heading=primary.cta service=primary.slug %}
+{% else %}
 {% include cta.html %}
+{% endif %}

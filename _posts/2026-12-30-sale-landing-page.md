@@ -3,7 +3,11 @@ title: "How to build a sale page that converts and can be reused"
 date: 2026-12-30 06:40:00 +0000
 categories: [Conversion]
 description: "A practical guide to Shopify campaign pages, covering layout, price display, and pre-launch checks."
-minutes: 5
+seo_title: "How to Build a Reusable Shopify Sale Landing Page"
+image: /assets/og/sale-landing-page.png
+services: [shopify-landing-pages]
+related: [shopify-speed, redesign-migration, apps-or-custom]
+minutes: 4
 cover: c
 cover_text: Sale
 ---
@@ -12,7 +16,7 @@ Black Friday, the holidays, an anniversary sale. Building every campaign page fr
 
 ## Make the offer clear in three seconds
 
-Visitors from ads have little patience. The first screen should answer three questions: what's the event, how much do I save, and when does it end?
+Visitors from ads have little patience, and [a slow page](/blog/2026/12/shopify-speed.html) uses it up fast. The first screen should answer three questions: what's the event, how much do I save, and when does it end?
 
 A structure that works well:
 
@@ -38,7 +42,7 @@ Shopify's automatic discounts usually apply in the cart or at checkout, so showi
 
 I split campaign pages into sections such as banners, product grids, bundles, countdowns, and terms. Headings, colors, products, and button labels all live in theme settings.
 
-For the next sale, your team duplicates the template and swaps the content. Developers only step in for genuinely new ideas.
+For the next sale, your team duplicates the template and swaps the content. Developers only step in for genuinely new ideas. This is how I approach [Shopify landing page development](/services/shopify-landing-pages/).
 
 More settings aren't always better. Expose what changes often and keep the rest fixed, so the layout stays intact.
 

@@ -1,25 +1,72 @@
 ---
 layout: default
 title: Contact
-description: Contact Rick about Shopify store builds, theme customization, and site optimization.
+seo_title: "Hire a Shopify Developer | Contact Rick"
+description: "Tell Rick about your Shopify project and get advice on store setup, theme customization, speed optimization, or a redesign."
 ---
+{% assign email = site.contact_email | default: '' | strip %}
+{% assign wechat = site.contact_wechat | default: '' | strip %}
+{% assign endpoint = site.form_endpoint | default: '' | strip %}
 <section class="page-head">
   <div class="wrap">
-    <p class="kicker">Contact</p>
+    {% include crumbs.html %}
     <h1>Let's talk about your store</h1>
     <p class="lead">Whether you're starting from scratch or improving an existing store, I'd be glad to hear from you.</p>
   </div>
 </section>
 
 <section class="wrap section-tight contact">
+  <form class="brief form" id="contact-form" method="POST" action="{{ endpoint }}" data-email="{{ email }}">
+    <h2>Project inquiry</h2>
+    <p>Share whatever you have. We can work out the rest together.</p>
+    <input type="hidden" name="_subject" value="New Shopify project inquiry">
+    <div class="form-row">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    </div>
+    <div class="form-row">
+      <label>Store URL <span class="opt">(optional)</span><input name="store" inputmode="url" placeholder="yourstore.com"></label>
+      <label>Service
+        <select name="service">
+          <option value="">Not sure yet</option>
+          {% assign services = site.services | sort: 'order' %}
+          {% for s in services %}<option value="{{ s.label | escape }}" data-slug="{{ s.slug }}">{{ s.label }}</option>{% endfor %}
+        </select>
+      </label>
+    </div>
+    <div class="form-row">
+      <label>Budget <span class="opt">(optional)</span>
+        <select name="budget">
+          <option value="">Prefer not to say</option>
+          <option>Under $500</option>
+          <option>$500 – $1,500</option>
+          <option>$1,500 – $5,000</option>
+          <option>$5,000+</option>
+        </select>
+      </label>
+      <label>How did you find me? <span class="opt">(optional)</span>
+        <select name="source">
+          <option value="">Select one</option>
+          <option>Google search</option>
+          <option>AI assistant</option>
+          <option>Community or forum</option>
+          <option>Referral</option>
+          <option>Other</option>
+        </select>
+      </label>
+    </div>
+    <label>Project details<textarea name="message" rows="6" required placeholder="What do you sell, what do you need, and when would you like to launch?"></textarea></label>
+    <button class="btn" type="submit">{% if endpoint.size > 0 %}Send inquiry{% else %}Continue in email{% endif %}</button>
+    {% if endpoint.size == 0 %}<p class="hint">This opens your email app with the message filled in. Nothing is stored on this site.</p>{% endif %}
+    <p class="form-status" id="form-status" role="status" hidden></p>
+  </form>
+
   <div class="contact-box">
-    <h2>Get in touch</h2>
-    {% assign email = site.contact_email | default: '' | strip %}
-    {% assign wechat = site.contact_wechat | default: '' | strip %}
+    <h2>Prefer to write directly?</h2>
     {% if email.size > 0 %}
     <div class="contact-row">
       <div><small>Email</small><strong>{{ email }}</strong></div>
-      <button type="button" class="copy" data-copy="{{ email }}">Copy</button>
+      <button type="button" class="copy" data-copy="{{ email }}" data-track="copy-email">Copy</button>
     </div>
     {% endif %}
     {% if wechat.size > 0 %}
@@ -29,22 +76,14 @@ description: Contact Rick about Shopify store builds, theme customization, and s
     </div>
     {% endif %}
     {% if email.size > 0 %}
-    <a class="btn btn-accent" href="mailto:{{ email }}?subject=Shopify%20project%20inquiry">Send an email</a>
+    <a class="btn btn-accent" href="mailto:{{ email }}?subject=Shopify%20project%20inquiry" data-track="mailto">Send an email</a>
     {% endif %}
-    {% if email.size == 0 and wechat.size == 0 %}
-    <p>Contact details are coming soon.</p>
-    {% endif %}
-  </div>
-
-  <div class="brief">
-    <h2>Helpful details to include</h2>
-    <p>Share whatever you have. We can work out the rest together.</p>
+    <h3>Helpful details</h3>
     <ul class="checklist">
-      <li>What you sell and which countries you target</li>
-      <li>Whether it's a new store or an existing one (include the URL)</li>
-      <li>Roughly how many products you have, and any sites you like</li>
-      <li>Must-have features such as subscriptions, bundles, or multiple languages</li>
-      <li>Your target launch date and budget range</li>
+      <li>What you sell and where</li>
+      <li>Roughly how many products you have</li>
+      <li>Must-have features</li>
+      <li>Sites you like</li>
     </ul>
   </div>
 </section>

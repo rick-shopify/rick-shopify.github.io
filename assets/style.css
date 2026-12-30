@@ -358,7 +358,7 @@ a.service p { flex: 1; margin-bottom: 18px; }
 .pdp fieldset input:focus-visible + span { outline: 3px solid var(--violet); outline-offset: 2px; }
 .opts { display: flex; flex-wrap: wrap; gap: 8px; }
 .tiers { display: grid; gap: 8px; }
-.tiers span { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.pdp .tiers span { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
 .tiers em { font-style: normal; font-size: 12px; font-weight: 700; background: var(--accent); color: var(--ink); padding: 1px 8px; border-radius: 99px; }
 .tiers i { margin-left: auto; font-style: normal; font-weight: 600; }
 

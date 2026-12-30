@@ -2,7 +2,7 @@
 {%- assign desc = page.description | default: site.description -%}
 {%- assign og_image = page.image | default: '/assets/og/default.png' | prepend: site.url -%}
 {%- if page.seo_title -%}{%- assign full_title = page.seo_title -%}{%- else -%}{%- capture full_title -%}{{ page.title }} | {{ site.title }}{%- endcapture -%}{%- endif -%}
-{%- assign person_id = site.url | append: '/about.html#rick' -%}
+{%- assign person_id = site.url | append: '/about#rick' -%}
 <title>{{ full_title | escape }}</title>
   <meta name="description" content="{{ desc | escape }}">
   {% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ canonical }}">{% endif %}
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="{{ page.title | default: site.title | escape }}">
   <meta name="twitter:card" content="summary_large_image">
   {% if page.layout == 'post' %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
-  {%- capture person -%}{"@type":"Person","@id":{{ person_id | jsonify }},"name":"Rick","jobTitle":"Shopify Developer","url":{{ '/about.html' | prepend: site.url | jsonify }},"knowsAbout":["Shopify","Liquid","Theme development","Web performance","Technical SEO"]}{%- endcapture -%}
+  {%- capture person -%}{"@type":"Person","@id":{{ person_id | jsonify }},"name":"Rick","jobTitle":"Shopify Developer","url":{{ '/about' | prepend: site.url | jsonify }},"knowsAbout":["Shopify","Liquid","Theme development","Web performance","Technical SEO"]}{%- endcapture -%}
   {%- unless page.noindex %}
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
@@ -28,11 +28,11 @@
   {%- else -%}
   {%- if page.layout == 'post' -%}
   {"@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"image":{{ og_image | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"dateModified":{{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},"mainEntityOfPage":{{ canonical | jsonify }},"author":{{ person }},"publisher":{"@id":{{ person_id | jsonify }}}},
-  {%- assign crumb_name = 'Articles' -%}{%- assign crumb_url = '/blog.html' -%}
+  {%- assign crumb_name = 'Articles' -%}{%- assign crumb_url = '/blog' -%}
   {%- elsif page.layout == 'service' -%}
   {"@type":"Service","name":{{ page.title | jsonify }},"serviceType":{{ page.label | jsonify }},"description":{{ desc | jsonify }},"url":{{ canonical | jsonify }},"provider":{{ person }}},
   {%- assign crumb_name = 'Services' -%}{%- assign crumb_url = '/services/' -%}
-  {%- elsif page.url == '/about.html' -%}
+  {%- elsif page.profile -%}
   {"@type":"ProfilePage","url":{{ canonical | jsonify }},"mainEntity":{{ person }}},
   {%- endif -%}
   {"@type":"BreadcrumbList","itemListElement":[

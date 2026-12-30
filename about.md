@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About Rick
+profile: true
 seo_title: "About Rick, Freelance Shopify Developer"
 lead: "I'm Rick, a developer focused on Shopify storefronts."
 description: "Meet Rick, a freelance Shopify developer working on theme development, store performance, and custom storefront features."

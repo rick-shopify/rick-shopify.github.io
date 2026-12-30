@@ -4,8 +4,8 @@ layout: default
 <article>
   <header class="page-head post-head">
     <div class="narrow">
-      {% include crumbs.html parent="Articles" href="/blog.html" %}
-      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><span>By <a href="/about.html" rel="author">Rick</a></span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time><span>{{ page.minutes | default: 5 }} min read</span></div>
+      {% include crumbs.html parent="Articles" href="/blog" %}
+      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><span>By <a href="/about" rel="author">Rick</a></span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time><span>{{ page.minutes | default: 5 }} min read</span></div>
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     </div>
@@ -30,7 +30,7 @@ layout: default
     <img src="/assets/favicon.svg" alt="" width="52" height="52" loading="lazy">
     <div>
       <strong>Rick · Shopify Developer</strong>
-      <p>I focus on Shopify theme development, redesigns, and performance. <a href="/about.html">More about me</a></p>
+      <p>I focus on Shopify theme development, redesigns, and performance. <a href="/about">More about me</a></p>
     </div>
   </div>
 </div>

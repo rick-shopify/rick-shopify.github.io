@@ -2,17 +2,36 @@
 layout: default
 ---
 <article>
-  <h1>{{ page.title }}</h1>
-  <p class="meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
-    {% if page.categories.size > 0 %} · {{ page.categories | join: "、" }}{% endif %}
-  </p>
-  <div class="content">
-    {{ content }}
+  <header class="page-head post-head">
+    <div class="narrow">
+      <a class="back" href="/blog.html">← 返回文章列表</a>
+      <div class="card-meta"><span class="tag">{{ page.categories | first }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span>{{ page.minutes | default: 5 }} 分钟阅读</span></div>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    </div>
+  </header>
+  <div class="post-layout">
+    <div class="prose" id="prose">
+      {{ content }}
+    </div>
+    <aside class="toc" id="toc" hidden aria-label="本文目录">
+      <p>本文目录</p>
+      <ol></ol>
+    </aside>
   </div>
 </article>
 
-<nav class="pager">
-  <span>{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">« {{ page.previous.title }}</a>{% endif %}</span>
-  <span>{% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} »</a>{% endif %}</span>
-</nav>
+<div class="narrow">
+  <div class="author">
+    <img src="/assets/favicon.svg" alt="" width="52" height="52">
+    <div>
+      <strong>Rick · Shopify 开发者</strong>
+      <p>专注 Shopify 主题开发、网站改版和性能优化。<a href="/about.html">了解更多</a></p>
+    </div>
+  </div>
+  <nav class="pager" aria-label="上下篇">
+    {% if page.previous %}<a href="{{ page.previous.url }}"><small>上一篇</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url }}"><small>下一篇</small>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</div>
+{% include cta.html %}

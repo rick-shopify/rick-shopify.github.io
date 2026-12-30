@@ -1,0 +1,48 @@
+---
+layout: default
+title: 联系合作
+description: 联系 Rick，咨询 Shopify 建站、主题定制和网站优化。
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">联系合作</p>
+    <h1>聊聊你的店铺</h1>
+    <p class="lead">不管是准备开新店，还是想改进现有网站，都欢迎来聊。</p>
+  </div>
+</section>
+
+<section class="wrap section-tight contact">
+  <div class="contact-box">
+    <h2>联系方式</h2>
+    {% if site.contact_email != blank %}
+    <div class="contact-row">
+      <div><small>邮箱</small><strong>{{ site.contact_email }}</strong></div>
+      <button type="button" class="copy" data-copy="{{ site.contact_email }}">复制</button>
+    </div>
+    {% endif %}
+    {% if site.contact_wechat != blank %}
+    <div class="contact-row">
+      <div><small>微信</small><strong>{{ site.contact_wechat }}</strong></div>
+      <button type="button" class="copy" data-copy="{{ site.contact_wechat }}">复制</button>
+    </div>
+    {% endif %}
+    {% if site.contact_email != blank %}
+    <a class="btn btn-accent" href="mailto:{{ site.contact_email }}?subject=Shopify 建站咨询">发送邮件</a>
+    {% endif %}
+    {% if site.contact_email == blank and site.contact_wechat == blank %}
+    <p>联系方式即将公布，请稍后再来。</p>
+    {% endif %}
+  </div>
+
+  <div class="brief">
+    <h2>可以先准备这些信息</h2>
+    <p>有多少说多少就行，没想清楚的部分我们可以一起梳理。</p>
+    <ul class="checklist">
+      <li>你卖什么产品，主要面向哪些国家或地区</li>
+      <li>是新建网站，还是改造现有店铺（附上网址）</li>
+      <li>大概有多少个商品，有没有喜欢的参考网站</li>
+      <li>必须实现的功能，例如订阅、套装、多语言</li>
+      <li>期望的上线时间和预算范围</li>
+    </ul>
+  </div>
+</section>

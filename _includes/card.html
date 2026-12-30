@@ -1,0 +1,11 @@
+{% assign post = include.post %}
+{% assign cat = post.categories | first %}
+<a class="card" href="{{ post.url }}" data-cat="{{ cat }}">
+  <div class="cover cover-{{ post.cover | default: 'a' }}" aria-hidden="true"><span>{{ post.cover_text | default: cat }}</span></div>
+  <div class="card-body">
+    <div class="card-meta"><span class="tag">{{ cat }}</span><span>{{ post.minutes | default: 5 }} 分钟阅读</span></div>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.description }}</p>
+    <span class="more">阅读全文 <i aria-hidden="true">→</i></span>
+  </div>
+</a>

@@ -1,27 +1,113 @@
 ---
 layout: default
 ---
-{% for post in paginator.posts %}
-<article class="post-item">
-  <h1><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h1>
-  <div class="content">
-    {% if post.content contains '<!-- more -->' %}
-      {{ post.excerpt }}
-    {% else %}
-      <p>{{ post.content | strip_html | strip | truncate: 160 }}</p>
-    {% endif %}
-  </div>
-  <p><a href="{{ post.url | relative_url }}">继续阅读全文 »</a></p>
-  <p class="meta">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
-    {% if post.categories.size > 0 %} · {{ post.categories | join: "、" }}{% endif %}
-  </p>
-</article>
-{% endfor %}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Shopify 独立站开发 · 可接合作</p>
+      <h1>把你的 Shopify 店铺<br>做得<span class="hl">好看、好卖、好打理</span></h1>
+      <p class="lead">我是 Rick，一名 Shopify 开发者。长期负责品牌独立站的主题开发、整站改版和多市场站点维护。交付的网站打开快，手机上顺手，日常换图改价你自己就能完成。</p>
+      <div class="actions">
+        <a class="btn btn-accent" href="/contact.html">咨询建站</a>
+        <a class="btn btn-ghost" href="#services">看看我能做什么</a>
+      </div>
+      <ul class="chips">
+        <li>电脑 / 平板 / 手机适配</li>
+        <li>后台可视化配置</li>
+        <li>附操作说明</li>
+      </ul>
+    </div>
 
-{% if paginator.total_pages > 1 %}
-<nav class="pager">
-  <span>{% if paginator.previous_page %}<a href="{{ paginator.previous_page_path | relative_url }}">« 较新的文章</a>{% endif %}</span>
-  <span>{% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">较早的文章 »</a>{% endif %}</span>
-</nav>
-{% endif %}
+    <div class="mock" aria-hidden="true">
+      <div class="mock-window">
+        <div class="mock-bar"><i></i><i></i><i></i><span>yourstore.com</span></div>
+        <div class="mock-body">
+          <div class="mock-nav"><b></b><em></em><em></em><em></em></div>
+          <div class="mock-banner">
+            <div><b></b><b class="s"></b><em></em><span class="mock-btn"></span></div>
+            <div class="mock-art"></div>
+          </div>
+          <div class="mock-grid">
+            <div><span></span><em></em><em class="s"></em></div>
+            <div><span></span><em></em><em class="s"></em></div>
+            <div><span></span><em></em><em class="s"></em></div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-phone"><span class="ph-img"></span><em></em><em class="s"></em><span class="ph-btn"></span></div>
+      <div class="mock-badge b1"><b>✓</b> 后台可自由编辑</div>
+      <div class="mock-badge b2"><b>↗</b> 首屏优先加载</div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" id="services">
+  <div class="section-head">
+    <p class="kicker">服务内容</p>
+    <h2>从开店到日常运营，开发的事交给我</h2>
+  </div>
+  <div class="services">
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v8h14v-8M10 20v-5h4v5"/></svg></span>
+      <h3>独立站搭建</h3>
+      <p>按你的品类和预算选主题、规划页面，把首页、商品页、购物车和基础设置一次配齐。</p>
+    </article>
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span>
+      <h3>主题与页面定制</h3>
+      <p>照着设计稿还原页面，做成可以在后台拖拽、替换内容的模块，后续改版少依赖开发。</p>
+    </article>
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+      <h3>促销活动页</h3>
+      <p>大促专题、组合套装、赠品和折扣展示。模块可以复用，下次活动换内容就能上线。</p>
+    </article>
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+      <h3>网站速度优化</h3>
+      <p>找出拖慢首屏的图片、视频和第三方脚本，在保留现有功能的前提下让页面更快打开。</p>
+    </article>
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
+      <h3>改版、迁移与多市场</h3>
+      <p>换主题、搬页面、开新国家站点。提前梳理旧功能和数据，照顾好搜索流量和广告追踪。</p>
+    </article>
+    <article class="service">
+      <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+      <h3>功能定制与自动化</h3>
+      <p>商品对比、选购问答、询盘表单、批量处理商品数据，以及插件满足不了的定制功能。</p>
+    </article>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">合作流程</p>
+      <h2>每一步都先确认，再往下做</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>沟通需求</h3><p>了解产品、目标市场和预算，给出做法建议和范围清单。</p></li>
+      <li><h3>确认方案</h3><p>定好页面结构、功能和时间安排，避免做到一半返工。</p></li>
+      <li><h3>开发与预览</h3><p>在预览环境里开发，你可以随时打开链接查看和提意见。</p></li>
+      <li><h3>上线与交接</h3><p>逐项检查购买流程后上线，并提供简明的后台操作说明。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-head row">
+    <div>
+      <p class="kicker">建站笔记</p>
+      <h2>写给商家的 Shopify 经验</h2>
+    </div>
+    <a class="link" href="/blog.html">查看全部文章 →</a>
+  </div>
+  <div class="cards">
+    {% for post in site.posts limit: 6 %}
+      {% include card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+
+{% include cta.html %}

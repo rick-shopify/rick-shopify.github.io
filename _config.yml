@@ -1,16 +1,15 @@
 title: Rick 的 Shopify 笔记
-description: 记录 Shopify 开发、运营和独立站相关的实践与思考
+description: Shopify 独立站开发者 Rick，提供建站、主题定制、速度优化和店铺改版服务，也在这里分享实用的建站经验。
 url: https://rick-shopify.github.io
-github_username: Rick-zjw
 lang: zh-CN
 timezone: Asia/Shanghai
 future: true
 
-permalink: /blog/:year/:month/:title.html
-excerpt_separator: "<!-- more -->"
+# 联系方式：至少填写一项，填写后会显示在网站上
+contact_email: ""
+contact_wechat: ""
 
-paginate: 10
-paginate_path: /page/:num/
+permalink: /blog/:year/:month/:title.html
 
 markdown: kramdown
 kramdown:
@@ -18,7 +17,6 @@ kramdown:
   syntax_highlighter: rouge
 
 plugins:
-  - jekyll-paginate
   - jekyll-feed
   - jekyll-seo-tag
 
